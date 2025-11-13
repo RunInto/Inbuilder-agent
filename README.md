@@ -28,7 +28,7 @@
 
 #### 联系方式
 
-#![输入图片说明](https://foruda.gitee.com/images/1763002321623672179/174ecc2b_2055847.jpeg "WechatIMG36563.jpg")lder-agent
+[输入链接说明](http://![输入图片说明](WechatIMG36563.jpg))
 #### 特技
 
 1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
